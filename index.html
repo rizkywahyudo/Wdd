@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Wedding of Alya &amp; Dimas — Silk Seal Letter</title>
+  <meta name="description" content="Undangan Pernikahan Digital Alya & Dimas" />
+
+  <!-- Google Fonts: Editorial Serif & Clean Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="locked">
+
+  <!-- ==================== 1. ENVELOPE / SILK SEAL COVER ==================== -->
+  <section id="envelope-cover" class="envelope-cover" aria-label="Sampul Undangan">
+    <div class="silk-bg-texture"></div>
+
+    <div class="envelope-wrapper">
+      <div class="envelope-card">
+        <!-- Top Flap -->
+        <div class="envelope-flap"></div>
+
+        <!-- Silk Ribbon Horizontal & Vertical -->
+        <div class="silk-ribbon-v"></div>
+        <div class="silk-ribbon-h"></div>
+
+        <!-- Letter Preview Content -->
+        <div class="envelope-content">
+          <p class="eyebrow">THE WEDDING OF</p>
+          <h1 class="cover-names" id="cover-couple-names">Alya &amp; Dimas</h1>
+          <p class="cover-date" id="cover-date">Sabtu, 12 Desember 2026</p>
+
+          <!-- Wax Seal Trigger -->
+          <button id="open-invitation-btn" class="wax-seal-btn" aria-label="Buka Undangan">
+            <span class="wax-seal-outer">
+              <span class="wax-seal-inner">
+                <span class="wax-monogram" id="wax-monogram">A&amp;D</span>
+              </span>
+            </span>
+            <span class="wax-label">Ketuk Segel untuk Membuka</span>
+          </button>
+
+          <div class="guest-box">
+            <p class="guest-intro">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+            <p class="guest-name" id="guest-name">Tamu Undangan</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 2. MAIN INVITATION LETTER ==================== -->
+  <main id="main-content" class="invitation-shell" aria-hidden="true">
+
+    <!-- HERO SECTION -->
+    <header id="home" class="section hero-section reveal">
+      <div class="letter-frame">
+        <div class="ornament-top" aria-hidden="true">
+          <svg viewBox="0 0 120 24" width="120" height="24" fill="none">
+            <path d="M2 12H44M76 12H118" stroke="currentColor" stroke-width="0.8"/>
+            <path d="M60 3L67 12L60 21L53 12L60 3Z" stroke="currentColor" stroke-width="1"/>
+            <circle cx="60" cy="12" r="2.2" fill="currentColor"/>
+          </svg>
+        </div>
+
+        <p class="eyebrow">UNDANGAN PERNIKAHAN</p>
+        <h2 class="hero-names" id="hero-couple-names">Alya &amp; Dimas</h2>
+        <p class="hero-subtitle">Dengan memohon rahmat dan ridho Tuhan Yang Maha Esa, kami mengundang Anda untuk merayakan hari bahagia kami.</p>
+
+        <div class="hero-arch-frame">
+          <div class="photo-placeholder hero-photo" id="hero-photo">
+            <div class="placeholder-inner">
+              <span class="script-accent">A &amp; D</span>
+              <small>Ganti dengan foto prewedding Anda</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-date-strip">
+          <span class="day-label" id="hero-day">SABTU</span>
+          <span class="date-divider"></span>
+          <span class="date-big" id="hero-date-num">12</span>
+          <span class="date-divider"></span>
+          <span class="month-year" id="hero-month-year">DESEMBER 2026</span>
+        </div>
+
+        <!-- Countdown -->
+        <div class="countdown-grid" id="countdown">
+          <div class="countdown-item">
+            <span class="count-num" id="cd-days">00</span>
+            <span class="count-label">Hari</span>
+          </div>
+          <div class="countdown-item">
+            <span class="count-num" id="cd-hours">00</span>
+            <span class="count-label">Jam</span>
+          </div>
+          <div class="countdown-item">
+            <span class="count-num" id="cd-minutes">00</span>
+            <span class="count-label">Menit</span>
+          </div>
+          <div class="countdown-item">
+            <span class="count-num" id="cd-seconds">00</span>
+            <span class="count-label">Detik</span>
+          </div>
+        </div>
+
+        <a href="#" id="save-calendar-btn" class="btn-outline" target="_blank" rel="noopener">
+          Simpan ke Google Calendar
+        </a>
+      </div>
+    </header>
+
+    <!-- QUOTE SECTION -->
+    <section class="section quote-section reveal">
+      <div class="paper-card quote-card">
+        <p class="arabic-text">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</p>
+        <blockquote class="quote-text">
+          “Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan-pasangan dari jenismu sendiri, supaya kamu cenderung dan merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang.”
+        </blockquote>
+        <p class="quote-source">— QS. Ar-Rum : 21 —</p>
+      </div>
+    </section>
+
+    <!-- COUPLE SECTION -->
+    <section id="mempelai" class="section couple-section reveal">
+      <div class="section-header">
+        <p class="eyebrow">MEMPELAI</p>
+        <h3 class="section-title">Pengantin Berbahagia</h3>
+      </div>
+
+      <div class="couple-grid">
+        <!-- Bride -->
+        <article class="couple-card paper-card">
+          <div class="arch-avatar">
+            <div class="photo-placeholder" id="bride-photo">
+              <span class="script-accent">A</span>
+            </div>
+          </div>
+          <h4 class="person-name" id="bride-name">Alya Putri Maharani, S.Ds.</h4>
+          <p class="person-parents" id="bride-parents">Putri Pertama dari<br>Bpk. Hendra Wijaya &amp; Ibu Ratna Dewi</p>
+          <a href="https://instagram.com" id="bride-ig" class="social-pill" target="_blank" rel="noopener">@alyamaharani</a>
+        </article>
+
+        <div class="couple-ampersand">&amp;</div>
+
+        <!-- Groom -->
+        <article class="couple-card paper-card">
+          <div class="arch-avatar">
+            <div class="photo-placeholder" id="groom-photo">
+              <span class="script-accent">D</span>
+            </div>
+          </div>
+          <h4 class="person-name" id="groom-name">Dimas Pratama Putra, S.T.</h4>
+          <p class="person-parents" id="groom-parents">Putra Kedua dari<br>Bpk. Bambang Santoso &amp; Ibu Sri Lestari</p>
+          <a href="https://instagram.com" id="groom-ig" class="social-pill" target="_blank" rel="noopener">@dimaspratama</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- EVENT DETAILS SECTION -->
+    <section id="acara" class="section event-section reveal">
+      <div class="section-header">
+        <p class="eyebrow">RANGKAIAN ACARA</p>
+        <h3 class="section-title">Waktu &amp; Lokasi</h3>
+      </div>
+
+      <div class="event-grid">
+        <!-- Akad -->
+        <article class="event-card paper-card">
+          <span class="event-badge">01</span>
+          <h4 class="event-title">Akad Nikah</h4>
+          <p class="event-date" id="akad-date">Sabtu, 12 Desember 2026</p>
+          <p class="event-time" id="akad-time">08.00 – 10.00 WIB</p>
+          <div class="hairline"></div>
+          <p class="event-venue" id="akad-venue">Masjid Agung Al-Azhar</p>
+          <p class="event-address" id="akad-address">Jl. Sisingamangaraja No.1, Kebayoran Baru, Jakarta Selatan</p>
+          <a href="https://maps.google.com" id="akad-maps" class="btn-solid" target="_blank" rel="noopener">Buka Google Maps</a>
+        </article>
+
+        <!-- Resepsi -->
+        <article class="event-card paper-card">
+          <span class="event-badge">02</span>
+          <h4 class="event-title">Resepsi Pernikahan</h4>
+          <p class="event-date" id="resepsi-date">Sabtu, 12 Desember 2026</p>
+          <p class="event-time" id="resepsi-time">11.00 – 14.00 WIB</p>
+          <div class="hairline"></div>
+          <p class="event-venue" id="resepsi-venue">Glass House Ballroom, The Hermitage</p>
+          <p class="event-address" id="resepsi-address">Jl. Cilacap No.1, Menteng, Jakarta Pusat</p>
+          <a href="https://maps.google.com" id="resepsi-maps" class="btn-solid" target="_blank" rel="noopener">Buka Google Maps</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- LOVE STORY SECTION -->
+    <section id="cerita" class="section story-section reveal">
+      <div class="section-header">
+        <p class="eyebrow">KISAH KAMI</p>
+        <h3 class="section-title">Perjalanan Cinta</h3>
+      </div>
+
+      <div class="timeline" id="story-timeline">
+        <div class="timeline-item">
+          <span class="timeline-year">2021</span>
+          <div class="timeline-card paper-card">
+            <h4>Pertemuan Pertama</h4>
+            <p>Berawal dari sebuah proyek kolaborasi di Jakarta, percakapan singkat tentang kopi dan desain menjadi awal dari cerita panjang kami.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-year">2023</span>
+          <div class="timeline-card paper-card">
+            <h4>Menjalin Komitmen</h4>
+            <p>Setelah saling mengenal lebih dalam, kami memutuskan untuk melangkah bersama dan saling mendukung dalam setiap proses kehidupan.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-year">2026</span>
+          <div class="timeline-card paper-card">
+            <h4>Menuju Pelaminan</h4>
+            <p>Dengan restu kedua orang tua dan keluarga besar, kami siap mengikat janji suci untuk memulai babak baru sebagai suami istri.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section id="galeri" class="section gallery-section reveal">
+      <div class="section-header">
+        <p class="eyebrow">GALERI</p>
+        <h3 class="section-title">Momen Bahagia</h3>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid">
+        <button class="gallery-item" data-caption="Prewedding Session — Jakarta">
+          <div class="photo-placeholder ratio-tall"><span>Foto 01</span></div>
+        </button>
+        <button class="gallery-item" data-caption="Engagement Day — 2025">
+          <div class="photo-placeholder ratio-square"><span>Foto 02</span></div>
+        </button>
+        <button class="gallery-item" data-caption="Golden Hour Walk">
+          <div class="photo-placeholder ratio-square"><span>Foto 03</span></div>
+        </button>
+        <button class="gallery-item" data-caption="Forever Begins">
+          <div class="photo-placeholder ratio-tall"><span>Foto 04</span></div>
+        </button>
+      </div>
+    </section>
+
+    <!-- DIGITAL GIFT / AMPLOP DIGITAL -->
+    <section id="hadiah" class="section gift-section reveal">
+      <div class="section-header">
+        <p class="eyebrow">TANDA KASIH</p>
+        <h3 class="section-title">Amplop Digital</h3>
+        <p class="section-desc">Doa restu Anda merupakan karunia terindah bagi kami. Namun apabila berkenan memberikan tanda kasih, dapat melalui rekening berikut:</p>
+      </div>
+
+      <div class="gift-grid">
+        <div class="gift-card paper-card">
+          <p class="bank-name">BANK BCA</p>
+          <p class="bank-number" id="rek-1">1234 5678 90</p>
+          <p class="bank-holder">a.n. Alya Putri Maharani</p>
+          <button class="btn-outline copy-btn" data-copy="1234567890">Salin Nomor Rekening</button>
+        </div>
+
+        <div class="gift-card paper-card">
+          <p class="bank-name">BANK MANDIRI</p>
+          <p class="bank-number" id="rek-2">0987 6543 2109</p>
+          <p class="bank-holder">a.n. Dimas Pratama Putra</p>
+          <button class="btn-outline copy-btn" data-copy="098765432109">Salin Nomor Rekening</button>
+        </div>
+      </div>
+
+      <div class="gift-address paper-card">
+        <p class="eyebrow">KIRIM KADO FISIK</p>
+        <p id="gift-address-text">Jl. Kemang Timur No. 45, Jakarta Selatan 12730 (Penerima: Alya / Dimas)</p>
+        <button class="btn-outline copy-btn" data-copy="Jl. Kemang Timur No. 45, Jakarta Selatan 12730">Salin Alamat</button>
+      </div>
+    </section>
+
+    <!-- RSVP & WISHES SECTION -->
+    <section id="rsvp" class="section rsvp-section reveal">
+      <div class="section-header">
+        <p class="eyebrow">KONFIRMASI &amp; DOA</p>
+        <h3 class="section-title">RSVP &amp; Buku Tamu</h3>
+      </div>
+
+      <form id="rsvp-form" class="paper-card rsvp-form">
+        <div class="form-group">
+          <label for="rsvp-name">Nama Lengkap</label>
+          <input type="text" id="rsvp-name" required placeholder="Masukkan nama Anda" />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="rsvp-status">Konfirmasi Kehadiran</label>
+            <select id="rsvp-status" required>
+              <option value="Hadir">Hadir</option>
+              <option value="Tidak Hadir">Tidak Hadir</option>
+              <option value="Masih Ragu">Masih Ragu</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="rsvp-guests">Jumlah Tamu</label>
+            <select id="rsvp-guests">
+              <option value="1">1 Orang</option>
+              <option value="2">2 Orang</option>
+              <option value="3">3 Orang</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="rsvp-message">Ucapan &amp; Doa</label>
+          <textarea id="rsvp-message" rows="3" required placeholder="Tulis doa terbaik untuk kedua mempelai..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-solid full-width">Kirim Ucapan</button>
+      </form>
+
+      <div class="wishes-list" id="wishes-list" aria-live="polite"></div>
+    </section>
+
+    <!-- CLOSING FOOTER -->
+    <footer class="section footer-section reveal">
+      <div class="paper-card closing-card">
+        <p class="closing-text">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+        <p class="eyebrow">KAMI YANG BERBAHAGIA</p>
+        <h3 class="closing-signature" id="footer-names">Alya &amp; Dimas</h3>
+      </div>
+      <p class="copyright">Dibuat dengan cinta • Silk Seal Letter Theme</p>
+    </footer>
+  </main>
+
+  <!-- ==================== FLOATING CONTROLS ==================== -->
+  <!-- Background Music Button -->
+  <button id="music-toggle" class="music-fab hidden" aria-label="Putar atau Jeda Musik" title="Musik Latar">
+    <span class="music-icon" id="music-icon">♪</span>
+  </button>
+
+  <!-- Audio Element (Ganti src dengan file MP3 Anda di folder assets/) -->
+  <audio id="bg-music" loop preload="none">
+    <!-- Contoh: <source src="assets/wedding-song.mp3" type="audio/mpeg"> -->
+  </audio>
+
+  <!-- Bottom Floating Navigation -->
+  <nav id="bottom-nav" class="bottom-nav hidden" aria-label="Navigasi Undangan">
+    <a href="#home">Beranda</a>
+    <a href="#mempelai">Mempelai</a>
+    <a href="#acara">Acara</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#rsvp">RSVP</a>
+  </nav>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <button id="lightbox-close" class="lightbox-close" aria-label="Tutup">&times;</button>
+    <div class="lightbox-content">
+      <div id="lightbox-body"></div>
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
