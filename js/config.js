@@ -26,5 +26,5 @@ const WEDDING_CONFIG = {
   },
 
   // Jika punya lagu MP3, letakkan di folder assets/ lalu isi misal: "assets/lagu.mp3"
-  musicUrl: ""
+  musicUrl: "assets/lagu.mp3"
 };
